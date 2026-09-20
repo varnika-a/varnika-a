@@ -21,6 +21,7 @@ Currently, I am focused on improving my knowledge of SQL, Power BI, Python, and 
 * Python
 * SQL
 * Excel
+* Power BI
 * Git & GitHub
 * Data Analysis
 * Machine Learning Fundamentals
@@ -37,25 +38,18 @@ Developed a machine learning project to analyze factors affecting student stress
 
 Built a customizable voice assistant using Python with personalized wake-word functionality and automation features.
 
+### AI-Powered Skill Analysis & Career Recommendation System
+
+AI-Powered system that analyzes users skills,identifies skill gaps and provides personalized career and project recommendations.
+
 ---
 
 ## Currently Learning
 
-* Power BI
 * Advanced SQL
 * Data Visualization
 * Machine Learning
 * Business Analytics
-
----
-
-## Goals for 2026
-
-* Build impactful data analytics projects
-* Strengthen SQL and Power BI skills
-* Gain internship experience
-* Contribute consistently on GitHub
-* Continue learning and growing as a technology professional
 
 ---
 
