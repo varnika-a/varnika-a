@@ -24,7 +24,9 @@ Currently, I am focused on improving my knowledge of SQL, Power BI, Python, and 
 * Power BI
 * Git & GitHub
 * Data Analysis
-* Machine Learning Fundamentals
+* Machine Learning Fundamental
+* Deep Learning
+* Data visualization
 
 ---
 
@@ -47,7 +49,6 @@ AI-Powered system that analyzes users skills,identifies skill gaps and provides 
 ## Currently Learning
 
 * Advanced SQL
-* Data Visualization
 * Machine Learning
 * Business Analytics
 
